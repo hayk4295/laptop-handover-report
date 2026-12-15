@@ -1,0 +1,17 @@
+{
+  "asset_id": "LAB-LAPTOP-044",
+  "inspection_date": "2027-01-12",
+  "condition": "fair",
+  "accessories": [
+    {"name": "USB-C charger", "expected": 1, "present": 0},
+    {"name": "Carry sleeve", "expected": 1, "present": 1}
+  ],
+  "checks": [
+    {"name": "Asset tag matches inventory", "required": true, "status": "passed"},
+    {"name": "Disk encryption confirmed", "required": true, "status": "not_run"},
+    {"name": "Spare adapter tested", "required": false, "status": "not_run"}
+  ],
+  "findings": [
+    {"severity": "cosmetic", "note": "Small scuff on the lid"}
+  ]
+}
